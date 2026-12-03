@@ -1,0 +1,33 @@
+'''
+AIM: Exploring and building a verification lab for penetration testing (Kali Linux)
+_______________________________________________________________________________________
+
+• Installing VMWare Player and Kali Linux Virtual Machine
+
+After Launching VMWare Player Setup.exe, Click on Yes to Allow then Click on Next
+
+Click on Tick to Accept terms & Conditions, then click on Next.
+
+Choose appropriate path to install VMWare and tick on second option, then click on Next.
+
+Click on Next, then Next and finish.
+
+• Download the Kali Linux Virtual Machine File & 7•Zip Archiver
+
+Install the 7-Zip Archiver.exe to further extract the Zip File of Kali Linux
+
+Right dick on the Zip file Of Kali Linux Virtual Machine and extract it to appropriate Drive and Folder
+
+Click on Open Virtual
+
+Machine & Select the Path (Drive & Folder) where the Kali Linux
+
+Virtual Machine Folder is Stored inside it, you'll find the "Kali-Linux-version.vmdk" file.
+
+Click on Edit Virtual Machine Settings & Set up Memory (Ram) as per required (minimum 4 GB).
+
+Finally Run the Kali Linux Virtual Machine, Click on Play Virtual Machine
+
+The both Username & Password for Login is " kali " and Done.
+
+'''
