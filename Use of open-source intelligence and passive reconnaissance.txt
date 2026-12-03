@@ -1,0 +1,56 @@
+'''
+AIM: Use of open-source intelligence and passive reconnaissance.
+________________________________________________________________
+
+OSINT & Reconnaissance (Information Gathering) using • Who.is, NSLookup,
+RedHawk & GHDB of a live Website.
+
+Who.is Lookup for gathering the website's Information such as domain-name, IP, Create,
+
+Update & Expiry Date, country, etc
+
+To use who.is lookup, enter the following command in the terminal:
+Who.is website name
+
+NSL00kup — nslookup google.com
+
+For gathering DNS server information such as canonical name, Address, etc.
+
+RedHawk — A CLI Based Recon Tool, to gather Information Of a live Website through
+different operations.
+
+Install RedHawk using github Repo —
+
+https://qithub.com/Tuhinshubhra/RED HAWK
+
+GO to RedHawk Directory — " cd RED_HAWK "
+
+List the Files inside Directory — " php rhawk php "
+
+Enter a Website to Scan & choose 1 or 2 for HTTP or HTTPS
+
+Performing Basic Recon, Geo-IP Lookup, Find Subdomains, etc.
+
+GHDB: Google Hacking Database — A Information Gathering Web Application for
+Google Dorking (Manipulating Google Search Engine)
+
+Google Filters are used in different ways & different scenarios for getting 
+private and hidden information of any website.
+
+Some Examples of Dorks for finding Sensitive Information –
+
+intitle: index of /concrete/Password
+
+intitle:"index of" "/usernames"
+
+filetype:csv intext:"Secret access key"
+
+intext:"user" filetype:php intext:"account" inurl:/admin
+
+inurl:"live/cam.html"
+
+Google Dorking of Hidden Oracle Log Files containing Sensitive Information such as Username, Passwords.
+
+Dork - allintext:username filetype:log “oracle”
+
+'''
