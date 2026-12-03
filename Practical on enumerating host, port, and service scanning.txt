@@ -1,0 +1,41 @@
+'''
+AIM: Practical on enumerating host, port, and service scanning.
+_________________________________________________________________
+
+💠Enumerating Hosts, Ports & Services Of a Domain or IP using Nmap in Kali Linux.
+
+Nmap, also known as Network Mapper, is a powerful open-source tool used for
+network exploration and security auditing. It is designed to scan and map networks,
+discover hosts, and identify open ports and services running on those hosts
+
+• Basic Nmap Commands in Linux —
+
+Nmap —h
+nmap <hostname or IP address>
+nmap -sv <hostname or IP address>
+nmap -ss <hostname or IP address>
+nmap -SA <hostname or IP address>
+nmap -p <hostname or Ip address>
+
+• Scanning a test Website — nmap scanme.nmap.org
+
+• Scanning for specific open ports — nmap 443 scanme.nmap.org
+
+• Scanning Services running on the Domain — nmap -sv scanme.nmap.org
+
+• OS Detection of Domain or IP address — nmap -0 192.168.10.123
+
+Host Scanning using Mass Scan:
+1. masscan —regress
+2. masscan —help
+3. sudo masscan -p 80,53 192.168.10.123
+
+Port Scanning and Service Scanning using MetasploitabIe2:
+1. nmap -v -p 0-65535 -A 192.168.10.123 -OA metasploitable2
+2. ls
+3. mkdir target (Making Directory)
+4. mv metasp10itable2. target/
+5. cd target/ (Change Directory)
+6. cat metaspoitable2.nmap
+
+'''
