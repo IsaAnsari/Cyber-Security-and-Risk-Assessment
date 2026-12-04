@@ -1,0 +1,75 @@
+'''
+AIM: Practical on Wireless and Bluetooth attacks.
+__________________________________________________
+
+To perform Wireless Attacks, we need below Requirements:
+
+Kali Linux (2023 or Latest) Virtual Machine
+
+TP Link Archer AC600 Wireless USB Adapter (Realtek8821AU)
+
+Passwords List containing max 100 Passwords for Attack
+
+Step 1: Installing Drivers for TP Link Wi-fi Adapter
+
+https://github.com/morrownr/8821 au •20210708
+
+The Github Repository contains the latest updated Drivers for Wi-fi Adapter to Install in
+Linux.
+
+Step 2: Configuring Initial Requirements for Wi-fi Monitoring and Gathering
+
+Commands:
+
+sudo su
+ip config wlanO down
+iwconfig wlanO mode monitor
+ipconfig wlanO up
+
+This will Turn on Monitor Mode which is Required for Gathering Wi-fi's BSSID
+
+Step 3: Collecting Target Wi-fi Details, such as BSSID, Channel, ESS D
+
+Commands:
+
+airodump-ng w1anO
+
+Step 4: Using Target Wi-ffs BSSID to Capture Handshake File, required for further Attack.
+
+Commands:
+
+airodump-ng —bssid [copied_bssid] —channel
+file-name-to-save] wlanO
+
+Step 5: After finding a Connected Station (device) to the Wi-fi, we will perform De-
+Auth Attack
+
+Commands:
+
+aireplay-ng —deauth [how-much-packets-to-send] -a [copied_bssid] wlanO
+
+This Attack will Disconnect all the Connected Devices from the Wi-fi, which will help to
+Capture the Handshake file, when any Of the Device try to re-connect to Wi-fi using Saved
+Password.
+
+Step 6: Checking for Captured Wi-fi Handshake and its EAPOL Data.
+
+In the Top Right-Side, if we get a message > WPA handshake: [BSSID] means it has
+successfully captured the Handshake file
+Check for EAPOL Data inside the saved Handshake-03.cap file
+
+Searching for 'eapol' in the filter search-box
+
+Step 7: Cracking Wi-fi Hash Password from a Passwords List from Aircrack•ng by
+performing Dictionary Attack
+
+Commands:
+
+aircrack-ng handshake-filename. cap -w wordlist-filename.bd
+
+It will take some time, depending on how big the Passwords List is & how much percent
+Of accuracy it takes to match the Original Password with the Hash.
+
+Finally, we have found the Key, Which is our matched password from the list.
+
+'''
