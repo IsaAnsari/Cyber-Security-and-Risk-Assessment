@@ -2,6 +2,9 @@
 AIM: Exploring and building a verification lab for penetration testing (Kali Linux)
 _______________________________________________________________________________________
 
+Kali Linux is open-source, Debian-based, and comes pre-loaded with hundreds of security testing, scanning, and exploitation tools.
+____________________________________________________________________________________________________________________________________
+
 • Installing VMWare Player and Kali Linux Virtual Machine
 
 After Launching VMWare Player Setup.exe, Click on Yes to Allow then Click on Next
