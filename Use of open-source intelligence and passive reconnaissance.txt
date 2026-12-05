@@ -2,6 +2,13 @@
 AIM: Use of open-source intelligence and passive reconnaissance.
 ________________________________________________________________
 
+OSINT is collecting and analyzing publicly available information (websites, 
+social media, public records, DNS/WHOIS data, code repositories) to gather intelligence ethically and legally.
+
+Passive Reconnaissance is Gathering target information without directly interacting with 
+the target’s systems or networks, leaving no direct trace in the target's local security logs.
+__________________________________________________________________________________________________________________
+
 OSINT & Reconnaissance (Information Gathering) using • Who.is, NSLookup,
 RedHawk & GHDB of a live Website.
 
