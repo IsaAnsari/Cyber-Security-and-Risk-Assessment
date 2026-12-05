@@ -2,6 +2,16 @@
 AIM: Practical on Wireless and Bluetooth attacks.
 __________________________________________________
 
+Bluetooth is a short-range wireless communication
+technology used to connect devices such as
+headphones, smartphones, keyboards and
+smartwatches.
+
+Bluetooth attacks involve exploiting weaknesses in
+Bluetooth communication, device pairing or
+implementation.
+______________________________________________________________
+
 To perform Wireless Attacks, we need below Requirements:
 
 Kali Linux (2023 or Latest) Virtual Machine
