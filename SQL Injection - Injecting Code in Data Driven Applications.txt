@@ -2,6 +2,13 @@
 AIM: Practical on injecting Code in Data Driven Applications: SQL Injection
 ____________________________________________________________________________
 
+A data-driven application is a software system that uses real-time data to inform 
+decisions, automate actions, and provide insights.
+
+Structured Query Language (SQL*) Injection is a code injection technique used to 
+modify or retrieve data from SQL databases.
+___________________________________________________________________________________
+
 Target URL: https://bwapp.hakhub.net/
 
 Step 1: Login using Username & Password, if not available create one
