@@ -8,6 +8,14 @@ Nmap, also known as Network Mapper, is a powerful open-source tool used for
 network exploration and security auditing. It is designed to scan and map networks,
 discover hosts, and identify open ports and services running on those hosts
 
+Host Discovery: Finding which IP addresses are active/online in a network (e.g., Ping sweep).
+
+Port Scanning: Identifying which TCP/UDP ports are open, closed, or filtered on an active host.
+
+Service Enumeration: Determining the exact application name, version, and configuration 
+running on those open ports (e.g., Apache 2.4.49 on port 80).
+______________________________________________________________________________________________
+
 • Basic Nmap Commands in Linux —
 
 Nmap —h
